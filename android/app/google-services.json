@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "871255310638",
+    "project_id": "engelsizevim-65561",
+    "storage_bucket": "engelsizevim-65561.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871255310638:android:bdd5fbf11f98d9b3bf7abf",
+        "android_client_info": {
+          "package_name": "com.purplecloudtr.engelsizevim"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_QaQZID35Z2EYJe1nUlBzYuOPa8jHfLs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
