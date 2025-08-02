@@ -11,13 +11,21 @@ import 'package:flutter/material.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 
 Future<void> speakDescription(String text) async {
-  FlutterTts flutterTts = FlutterTts();
-  // Tercih edilen dil ve ses ayarları
-  await flutterTts.setLanguage("tr-TR"); // Örneğin Türkçe için tr-TR
-  await flutterTts.setSpeechRate(1.0); // Konuşma hızı (1.0 normal hız)
-  await flutterTts.setPitch(1.0); // Ses tonu (1.0 varsayılan)
-  // Metni seslendir
-  await flutterTts.speak(text);
+  try {
+    // FlutterTts instance oluştur
+    final flutterTts = FlutterTts();
+
+    // Dil ve ayarları yapılandır
+    await flutterTts.setLanguage("tr-TR");
+    await flutterTts.setSpeechRate(1.0);
+    await flutterTts.setPitch(1.0);
+
+    // Metni oku
+    await flutterTts.speak(text);
+  } catch (e) {
+    // Hata durumunda sessizce geç
+    debugPrint('TTS Error: $e');
+  }
 }
 // Set your action name, define your arguments and return parameter,
 // and then add the boilerplate code using the green button on the right!

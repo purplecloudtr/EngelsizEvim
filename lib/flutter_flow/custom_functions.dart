@@ -18,3 +18,13 @@ String? generateConversationId(String? propertyId) {
       '_audio_' +
       DateTime.now().millisecondsSinceEpoch.toString();
 }
+
+String stringToImagePath(String image) {
+  return image;
+}
+
+List<String> listStringToImage(List<String> stringList) {
+  return stringList.map((str) {
+    return stringToImagePath(str);
+  }).toList();
+}
