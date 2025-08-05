@@ -344,7 +344,7 @@ class _AddListingPageWidgetState extends State<AddListingPageWidget> {
                                           return AlertDialog(
                                             title: Text('Sesli betimleme'),
                                             content: Text(
-                                                'Sesli betimkleme hazırlanıyor'),
+                                                'Sesli betimleme hazırlanıyor'),
                                             actions: [
                                               TextButton(
                                                 onPressed: () => Navigator.pop(
@@ -359,10 +359,12 @@ class _AddListingPageWidgetState extends State<AddListingPageWidget> {
                                         context: context,
                                         prompt:
                                             'Bu emlak ilanındaki resimleri detaylı şekilde tarif et. Her odayı, alanı ve özelliği açıkla.',
-                                        imageUrl: _model
-                                            .uploadedFileUrls_uploadMediaIlan
-                                            .firstOrNull,
-                                        threadId: 'generateConversationId()',
+                                        imageUrl: functions.stringToImagePath(
+                                            (FFAppState()
+                                                    .imagesAppState
+                                                    .isNotEmpty)
+                                                .toString()),
+                                        threadId: 'audio_description_thread',
                                         agentCloudFunctionName:
                                             'audioDescription',
                                         provider: 'OPENAI',
